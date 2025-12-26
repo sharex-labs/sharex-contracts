@@ -1,0 +1,14 @@
+{
+  "lib/forge-std": {
+    "rev": "60acb7aaadcce2d68e52986a0a66fe79f07d138f"
+  },
+  "lib/openzeppelin-contracts": {
+    "rev": "cc94ea49301460aa6bd39edf29b2ab953d1d80b5"
+  },
+  "lib/openzeppelin-contracts-upgradeable": {
+    "rev": "16fc2b11bfc04e7f9ca42784724c28dd8d2e0587"
+  },
+  "lib/solady": {
+    "rev": "2af06408b6a204824c2ecb245779ed400b535fb5"
+  }
+}
